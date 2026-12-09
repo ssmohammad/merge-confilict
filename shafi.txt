@@ -1,4 +1,3 @@
 shafi mohammad
 software
-age = 50
-age = 45
+age = 90
