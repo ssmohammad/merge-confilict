@@ -1,3 +1,9 @@
+<<<<<<< HEAD
 shafi mohammad 
 software
 age = 40
+=======
+shafi mohammad
+software
+age = 45
+>>>>>>> 4df47c3 (shafi.txt commit by user2)
